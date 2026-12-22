@@ -1,0 +1,86 @@
+name: Vaulby
+options:
+  bundleIdPrefix: com.aerixity
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    MARKETING_VERSION: "2.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "6.0"
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    ARCHS: arm64
+    ONLY_ACTIVE_ARCH: NO
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+
+targets:
+  Vaulby:
+    type: application
+    platform: macOS
+    sources:
+      - path: Vaulby
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aerixity.Vaulby
+        PRODUCT_NAME: Vaulby
+        INFOPLIST_FILE: Vaulby/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Vaulby/Vaulby.entitlements
+        ENABLE_HARDENED_RUNTIME: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        COMBINE_HIDPI_IMAGES: YES
+    postCompileScripts:
+      - name: Build vaulby engine
+        basedOnDependencyAnalysis: false
+        shell: /bin/bash
+        script: |
+          set -euo pipefail
+          # Helpers, not MacOS: "vaulby" and "Vaulby" collide on a case-insensitive disk.
+          # Xcode's PATH omits Homebrew.
+          export PATH="/opt/homebrew/bin:/usr/local/bin:${PATH}"
+          if ! command -v go >/dev/null; then
+            echo "error: Go is required to build the vaulby engine (brew install go)" >&2
+            exit 1
+          fi
+          cd "${SRCROOT}/.."
+          mkdir -p "${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/Helpers"
+          CGO_ENABLED=0 GOARCH=arm64 go build -trimpath \
+            -ldflags "-s -w -X main.version=${MARKETING_VERSION}" \
+            -o "${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/Helpers/vaulby" ./cmd/vaulby
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(CONTENTS_FOLDER_PATH)/Helpers/vaulby
+
+  VaulbyTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: VaulbyTests
+    dependencies:
+      - target: Vaulby
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aerixity.VaulbyTests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Vaulby.app/Contents/MacOS/Vaulby
+        BUNDLE_LOADER: $(TEST_HOST)
+
+schemes:
+  Vaulby:
+    build:
+      targets:
+        Vaulby: all
+        VaulbyTests: [test]
+    test:
+      targets:
+        - VaulbyTests
+      gatherCoverageData: true
+    run:
+      config: Debug
+    archive:
+      config: Release
