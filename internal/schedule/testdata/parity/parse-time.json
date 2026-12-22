@@ -1,0 +1,182 @@
+[
+  {
+    "input": "02:00",
+    "result": {
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "input": "23:59",
+    "result": {
+      "hour": 23,
+      "minute": 59
+    }
+  },
+  {
+    "input": "9:5",
+    "result": {
+      "hour": 9,
+      "minute": 5
+    }
+  },
+  {
+    "input": "0:0",
+    "result": {
+      "hour": 0,
+      "minute": 0
+    }
+  },
+  {
+    "input": "00:00",
+    "result": {
+      "hour": 0,
+      "minute": 0
+    }
+  },
+  {
+    "input": "24:00",
+    "result": null
+  },
+  {
+    "input": "12:60",
+    "result": null
+  },
+  {
+    "input": "noon",
+    "result": null
+  },
+  {
+    "input": "",
+    "result": null
+  },
+  {
+    "input": "1200",
+    "result": null
+  },
+  {
+    "input": "002:00",
+    "result": null
+  },
+  {
+    "input": "02:000",
+    "result": null
+  },
+  {
+    "input": "-1:00",
+    "result": null
+  },
+  {
+    "input": "+1:00",
+    "result": null
+  },
+  {
+    "input": "1:2:3",
+    "result": null
+  },
+  {
+    "input": "2:00 PM",
+    "result": null
+  },
+  {
+    "input": "02:00\u0000",
+    "result": null
+  },
+  {
+    "input": " 02:00 ",
+    "result": {
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "input": "\t02:00\n",
+    "result": {
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "input": "07:30\n\n",
+    "result": {
+      "hour": 7,
+      "minute": 30
+    }
+  },
+  {
+    "input": "\r\n07:30",
+    "result": {
+      "hour": 7,
+      "minute": 30
+    }
+  },
+  {
+    "input": "\u000b02:00",
+    "result": {
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "input": "\f02:00",
+    "result": {
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "input": " 02:00 ",
+    "result": {
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "input": "﻿02:00",
+    "result": {
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "input": "  02:00  ",
+    "result": {
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "input": "　02:00",
+    "result": {
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "input": " 02:00",
+    "result": {
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "input": "02:00",
+    "result": null
+  },
+  {
+    "input": "​02:00",
+    "result": null
+  },
+  {
+    "input": "᠎02:00",
+    "result": null
+  },
+  {
+    "input": "٢:٠٠",
+    "result": null
+  },
+  {
+    "input": "０２:00",
+    "result": null
+  }
+]

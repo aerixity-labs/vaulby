@@ -1,0 +1,112 @@
+[
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "website",
+        "primary": true,
+        "href": "https://example.com"
+      },
+      {
+        "label": "other",
+        "primary": false,
+        "href": "https://other.com"
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f-USERNAME",
+        "type": "STRING",
+        "purpose": "USERNAME",
+        "label": "l",
+        "value": "first-user"
+      },
+      {
+        "id": "f-USERNAME",
+        "type": "STRING",
+        "purpose": "USERNAME",
+        "label": "l",
+        "value": "second-user"
+      },
+      {
+        "id": "f-PASSWORD",
+        "type": "CONCEALED",
+        "purpose": "PASSWORD",
+        "label": "l",
+        "value": "first-pass"
+      },
+      {
+        "id": "f-PASSWORD",
+        "type": "CONCEALED",
+        "purpose": "PASSWORD",
+        "label": "l",
+        "value": "second-pass"
+      },
+      {
+        "id": "f-NOTES",
+        "type": "OTP",
+        "purpose": "NOTES",
+        "label": "l",
+        "value": "otp-by-type"
+      },
+      {
+        "id": "f-OTP",
+        "type": "OTP",
+        "label": "l",
+        "value": "second-otp"
+      }
+    ]
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "website",
+        "primary": true,
+        "href": "https://example.com"
+      },
+      {
+        "label": "other",
+        "primary": false,
+        "href": "https://other.com"
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f-username",
+        "type": "STRING",
+        "purpose": "username",
+        "label": "l",
+        "value": "lowercase purpose ignored"
+      }
+    ]
+  }
+]

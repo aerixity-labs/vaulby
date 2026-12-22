@@ -1,0 +1,126 @@
+[
+  {
+    "id": "bare",
+    "category": "LOGIN"
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [],
+    "tags": [],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": []
+  },
+  {
+    "id": "item-1",
+    "title": null,
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": null,
+    "tags": null,
+    "favorite": null,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": null,
+    "state": null
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "website",
+        "primary": true,
+        "href": "https://example.com"
+      },
+      {
+        "label": "other",
+        "primary": false,
+        "href": "https://other.com"
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f1",
+        "type": "STRING",
+        "purpose": "USERNAME",
+        "label": "username"
+      }
+    ]
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "website",
+        "primary": true,
+        "href": "https://example.com"
+      },
+      {
+        "label": "other",
+        "primary": false,
+        "href": "https://other.com"
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f-PASSWORD",
+        "type": "CONCEALED",
+        "purpose": "PASSWORD",
+        "label": "l",
+        "value": null
+      }
+    ]
+  }
+]
