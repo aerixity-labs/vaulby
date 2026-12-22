@@ -1,0 +1,11 @@
+Title	Url	Username	Password	OTPAuth	Favorite	Archived	Tags	Notes
+My Login	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	false	true	work;important	Some notes here
+My Login	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+My Login	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+My Login	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+My Login	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	false	false	work;important	Some notes here
+My Login	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	false	false	work;important	Some notes here
+My Login	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+My Login	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+My Login	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+My Login	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here

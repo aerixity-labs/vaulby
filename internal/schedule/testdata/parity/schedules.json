@@ -1,0 +1,2786 @@
+[
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 1,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every day at 00:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 0,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every Sunday at 00:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 1,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every Monday at 00:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 2,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every Tuesday at 00:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 3,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every Wednesday at 00:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 4,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every Thursday at 00:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 5,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every Friday at 00:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 6,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every Saturday at 00:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 1,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 1 of every month at 00:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 15,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 15 of every month at 00:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 28,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 28 of every month at 00:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 1,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every day at 02:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 0,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every Sunday at 02:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 1,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every Monday at 02:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 2,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every Tuesday at 02:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 3,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every Wednesday at 02:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 4,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every Thursday at 02:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 5,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every Friday at 02:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 6,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every Saturday at 02:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 1,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 1 of every month at 02:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 15,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 15 of every month at 02:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 28,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 28 of every month at 02:00",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 1,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every day at 09:05",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 0,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every Sunday at 09:05",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 1,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every Monday at 09:05",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 2,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every Tuesday at 09:05",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 3,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every Wednesday at 09:05",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 4,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every Thursday at 09:05",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 5,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every Friday at 09:05",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 6,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every Saturday at 09:05",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 1,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 1 of every month at 09:05",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 15,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 15 of every month at 09:05",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 28,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 28 of every month at 09:05",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 1,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every day at 23:59",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 0,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every Sunday at 23:59",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 1,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every Monday at 23:59",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 2,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every Tuesday at 23:59",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 3,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every Wednesday at 23:59",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 4,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every Thursday at 23:59",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 5,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every Friday at 23:59",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 1,
+      "weekday": 6,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every Saturday at 23:59",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 1,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 1 of every month at 23:59",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 15,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 15 of every month at 23:59",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 1,
+      "day": 28,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 28 of every month at 23:59",
+    "intervalDays": 0,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 2,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 2 days at 00:00",
+    "intervalDays": 2,
+    "calendarInterval": {
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 0,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Sunday at 00:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 1,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Monday at 00:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 2,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Tuesday at 00:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 3,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Wednesday at 00:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 4,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Thursday at 00:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 5,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Friday at 00:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 6,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Saturday at 00:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 1,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 1 every 2 months at 00:00",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 15,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 15 every 2 months at 00:00",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 28,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 28 every 2 months at 00:00",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 2,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 2 days at 02:00",
+    "intervalDays": 2,
+    "calendarInterval": {
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 0,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Sunday at 02:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 1,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Monday at 02:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 2,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Tuesday at 02:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 3,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Wednesday at 02:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 4,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Thursday at 02:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 5,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Friday at 02:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 6,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 2 weeks on Saturday at 02:00",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 1,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 1 every 2 months at 02:00",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 15,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 15 every 2 months at 02:00",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 28,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 28 every 2 months at 02:00",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 2,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 2 days at 09:05",
+    "intervalDays": 2,
+    "calendarInterval": {
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 0,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 2 weeks on Sunday at 09:05",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 1,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 2 weeks on Monday at 09:05",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 2,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 2 weeks on Tuesday at 09:05",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 3,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 2 weeks on Wednesday at 09:05",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 4,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 2 weeks on Thursday at 09:05",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 5,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 2 weeks on Friday at 09:05",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 6,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 2 weeks on Saturday at 09:05",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 1,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 1 every 2 months at 09:05",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 15,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 15 every 2 months at 09:05",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 28,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 28 every 2 months at 09:05",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 2,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 2 days at 23:59",
+    "intervalDays": 2,
+    "calendarInterval": {
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 0,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 2 weeks on Sunday at 23:59",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 1,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 2 weeks on Monday at 23:59",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 2,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 2 weeks on Tuesday at 23:59",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 3,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 2 weeks on Wednesday at 23:59",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 4,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 2 weeks on Thursday at 23:59",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 5,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 2 weeks on Friday at 23:59",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 2,
+      "weekday": 6,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 2 weeks on Saturday at 23:59",
+    "intervalDays": 14,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 1,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 1 every 2 months at 23:59",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 15,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 15 every 2 months at 23:59",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 2,
+      "day": 28,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 28 every 2 months at 23:59",
+    "intervalDays": 56,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 3,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 3 days at 00:00",
+    "intervalDays": 3,
+    "calendarInterval": {
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 0,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Sunday at 00:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 1,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Monday at 00:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 2,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Tuesday at 00:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 3,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Wednesday at 00:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 4,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Thursday at 00:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 5,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Friday at 00:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 6,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Saturday at 00:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 1,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 1 every 3 months at 00:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 15,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 15 every 3 months at 00:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 28,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 28 every 3 months at 00:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 3,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 3 days at 02:00",
+    "intervalDays": 3,
+    "calendarInterval": {
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 0,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Sunday at 02:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 1,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Monday at 02:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 2,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Tuesday at 02:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 3,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Wednesday at 02:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 4,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Thursday at 02:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 5,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Friday at 02:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 6,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 3 weeks on Saturday at 02:00",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 1,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 1 every 3 months at 02:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 15,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 15 every 3 months at 02:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 28,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 28 every 3 months at 02:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 3,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 3 days at 09:05",
+    "intervalDays": 3,
+    "calendarInterval": {
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 0,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 3 weeks on Sunday at 09:05",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 1,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 3 weeks on Monday at 09:05",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 2,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 3 weeks on Tuesday at 09:05",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 3,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 3 weeks on Wednesday at 09:05",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 4,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 3 weeks on Thursday at 09:05",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 5,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 3 weeks on Friday at 09:05",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 6,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 3 weeks on Saturday at 09:05",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 1,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 1 every 3 months at 09:05",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 15,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 15 every 3 months at 09:05",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 28,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 28 every 3 months at 09:05",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 3,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 3 days at 23:59",
+    "intervalDays": 3,
+    "calendarInterval": {
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 0,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 3 weeks on Sunday at 23:59",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 1,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 3 weeks on Monday at 23:59",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 2,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 3 weeks on Tuesday at 23:59",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 3,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 3 weeks on Wednesday at 23:59",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 4,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 3 weeks on Thursday at 23:59",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 5,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 3 weeks on Friday at 23:59",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 3,
+      "weekday": 6,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 3 weeks on Saturday at 23:59",
+    "intervalDays": 21,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 1,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 1 every 3 months at 23:59",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 15,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 15 every 3 months at 23:59",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 3,
+      "day": 28,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 28 every 3 months at 23:59",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 12,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 12 days at 00:00",
+    "intervalDays": 12,
+    "calendarInterval": {
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 0,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Sunday at 00:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 1,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Monday at 00:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 2,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Tuesday at 00:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 3,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Wednesday at 00:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 4,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Thursday at 00:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 5,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Friday at 00:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 6,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Saturday at 00:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 1,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 1 every 12 months at 00:00",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 15,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 15 every 12 months at 00:00",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 28,
+      "hour": 0,
+      "minute": 0
+    },
+    "describe": "On day 28 every 12 months at 00:00",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 0,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 12,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 12 days at 02:00",
+    "intervalDays": 12,
+    "calendarInterval": {
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 0,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Sunday at 02:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 1,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Monday at 02:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 2,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Tuesday at 02:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 3,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Wednesday at 02:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 4,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Thursday at 02:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 5,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Friday at 02:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 6,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "Every 12 weeks on Saturday at 02:00",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 1,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 1 every 12 months at 02:00",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 15,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 15 every 12 months at 02:00",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 28,
+      "hour": 2,
+      "minute": 0
+    },
+    "describe": "On day 28 every 12 months at 02:00",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 2,
+      "Minute": 0
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 12,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 12 days at 09:05",
+    "intervalDays": 12,
+    "calendarInterval": {
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 0,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 12 weeks on Sunday at 09:05",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 1,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 12 weeks on Monday at 09:05",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 2,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 12 weeks on Tuesday at 09:05",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 3,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 12 weeks on Wednesday at 09:05",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 4,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 12 weeks on Thursday at 09:05",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 5,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 12 weeks on Friday at 09:05",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 6,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "Every 12 weeks on Saturday at 09:05",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 1,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 1 every 12 months at 09:05",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 15,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 15 every 12 months at 09:05",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 28,
+      "hour": 9,
+      "minute": 5
+    },
+    "describe": "On day 28 every 12 months at 09:05",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 9,
+      "Minute": 5
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "daily",
+      "interval": 12,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 12 days at 23:59",
+    "intervalDays": 12,
+    "calendarInterval": {
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 0,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 12 weeks on Sunday at 23:59",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 0,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 1,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 12 weeks on Monday at 23:59",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 1,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 2,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 12 weeks on Tuesday at 23:59",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 2,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 3,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 12 weeks on Wednesday at 23:59",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 3,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 4,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 12 weeks on Thursday at 23:59",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 4,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 5,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 12 weeks on Friday at 23:59",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 5,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "weekly",
+      "interval": 12,
+      "weekday": 6,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "Every 12 weeks on Saturday at 23:59",
+    "intervalDays": 84,
+    "calendarInterval": {
+      "Weekday": 6,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 1,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 1 every 12 months at 23:59",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 1,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 15,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 15 every 12 months at 23:59",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 15,
+      "Hour": 23,
+      "Minute": 59
+    }
+  },
+  {
+    "schedule": {
+      "frequency": "monthly",
+      "interval": 12,
+      "day": 28,
+      "hour": 23,
+      "minute": 59
+    },
+    "describe": "On day 28 every 12 months at 23:59",
+    "intervalDays": 336,
+    "calendarInterval": {
+      "Day": 28,
+      "Hour": 23,
+      "Minute": 59
+    }
+  }
+]

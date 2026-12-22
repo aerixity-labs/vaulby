@@ -1,0 +1,97 @@
+[
+  {
+    "name": "node-weekly",
+    "options": {
+      "label": "com.user.vaulby",
+      "programArguments": [
+        "/opt/homebrew/bin/node",
+        "/opt/homebrew/lib/node_modules/get-reflect/dist/cli.js",
+        "backup",
+        "--scheduled"
+      ],
+      "workingDir": "/Users/test",
+      "calendarInterval": {
+        "Weekday": 1,
+        "Hour": 2,
+        "Minute": 0
+      },
+      "logPath": "/Users/test/Library/Logs/vaulby.log",
+      "pathEnv": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+    }
+  },
+  {
+    "name": "daily",
+    "options": {
+      "label": "com.user.vaulby",
+      "programArguments": [
+        "/opt/homebrew/bin/vaulby",
+        "backup",
+        "--scheduled"
+      ],
+      "workingDir": "/Users/test",
+      "calendarInterval": {
+        "Hour": 6,
+        "Minute": 30
+      },
+      "logPath": "/Users/test/Library/Logs/vaulby.log",
+      "pathEnv": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+    }
+  },
+  {
+    "name": "monthly",
+    "options": {
+      "label": "com.user.vaulby",
+      "programArguments": [
+        "/opt/homebrew/bin/vaulby",
+        "backup",
+        "--scheduled"
+      ],
+      "workingDir": "/Users/test",
+      "calendarInterval": {
+        "Day": 28,
+        "Hour": 23,
+        "Minute": 59
+      },
+      "logPath": "/Users/test/Library/Logs/vaulby.log",
+      "pathEnv": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+    }
+  },
+  {
+    "name": "xml-special",
+    "options": {
+      "label": "com.user.vaulby",
+      "programArguments": [
+        "/opt/homebrew/bin/vaulby",
+        "backup",
+        "--scheduled"
+      ],
+      "workingDir": "/Users/a&b/<dir>",
+      "calendarInterval": {
+        "Weekday": 1,
+        "Hour": 2,
+        "Minute": 0
+      },
+      "logPath": "/Users/q\"uote/'apos'/log]]>.log",
+      "pathEnv": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+    }
+  },
+  {
+    "name": "unicode-spaces",
+    "options": {
+      "label": "com.user.vaulby",
+      "programArguments": [
+        "/Users/Jürgen Ö/bin/vaulby",
+        "backup",
+        "--scheduled"
+      ],
+      "workingDir": "/Users/Jürgen Ö",
+      "calendarInterval": {
+        "Weekday": 1,
+        "Hour": 2,
+        "Minute": 0
+      },
+      "logPath": "/Users/test/Library/Logs/vaulby.log",
+      "pathEnv": "/Users/Jürgen Ö/bin:/usr/bin"
+    }
+  }
+]

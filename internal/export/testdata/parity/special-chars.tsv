@@ -1,0 +1,22 @@
+Title	Url	Username	Password	OTPAuth	Favorite	Archived	Tags	Notes
+"Tab	here"	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+"Say ""hi"""	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+"Line
+break"	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+"Carriagereturn"	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+"Windows
+line"	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+" leading space"	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+"trailing space "	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+" "	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+"﻿BOM first"	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+"BOM﻿inside"	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+Ünïcödé 日本語 🔐 Привіт	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+Line separator	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+comma,semi;colon	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+'single' quotes	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here
+Secret fields	https://example.com	" user "	"p""a	s
+s"	otpauth://totp/x?secret=ABC&issuer=A%20B	true	false	work;important	"multi
+line
+notes	with tab"

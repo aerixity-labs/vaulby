@@ -1,0 +1,3 @@
+Title	Url	Username	Password	OTPAuth	Favorite	Archived	Tags	Notes
+My Login	https://example.com	first-user	first-pass	otp-by-type	true	false	work;important	otp-by-type
+My Login	https://example.com				true	false	work;important	
