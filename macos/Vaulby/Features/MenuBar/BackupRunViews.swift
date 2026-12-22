@@ -99,16 +99,21 @@ struct RunningView: View {
   }
 
   private var strip: some View {
+    let ticks = run.ticks(Self.ticks)
+    return row(ticks, fill: color)
+      // The sheen runs over the filled ticks only, so the part still to come stays still.
+      .overlay { Color.clear.shimmer(Palette.sheen).mask { row(ticks) { $0.filled ? .black : .clear } } }
+      .frame(height: 18)
+      .motion(Motion.easeOut(0.3), value: run)
+      .accessibilityHidden(true)
+  }
+
+  private func row(_ ticks: [BackupRun.Tick], fill: @escaping (BackupRun.Tick) -> Color) -> some View {
     HStack(spacing: 2) {
-      ForEach(Array(run.ticks(Self.ticks).enumerated()), id: \.offset) { _, tick in
-        Capsule()
-          .fill(color(tick))
-          .frame(maxWidth: .infinity)
+      ForEach(Array(ticks.enumerated()), id: \.offset) { _, tick in
+        Capsule().fill(fill(tick)).frame(maxWidth: .infinity)
       }
     }
-    .frame(height: 18)
-    .motion(Motion.easeOut(0.3), value: run)
-    .accessibilityHidden(true)
   }
 
   private func color(_ tick: BackupRun.Tick) -> Color {

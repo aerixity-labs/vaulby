@@ -55,6 +55,8 @@ enum Palette {
     Color(light: 0xec4899, dark: 0xf472b6),
     Color(light: 0xd97706, dark: 0xfbbf24),
   ]
+  /// The light band that sweeps over a filled series strip while it works.
+  static let sheen = Color(light: 0xffffff, lightAlpha: 0.55, dark: 0xffffff, darkAlpha: 0.35)
 
   /// Teal, for keyboard focus and selection only.
   static let focus = Color(light: 0x0f766e, dark: 0x2dd4bf)

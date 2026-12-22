@@ -196,29 +196,42 @@ struct EmptyState<Actions: View>: View {
 struct Skeleton: View {
   var height: CGFloat = 12
 
-  @Environment(\.accessibilityReduceMotion) private var reduceMotion
-  @State private var phase: CGFloat = -1
-
   var body: some View {
     RoundedRectangle(cornerRadius: 4, style: .continuous)
       .fill(Palette.neutralSoft)
-      .overlay {
-        if !reduceMotion {
-          GeometryReader { proxy in
-            LinearGradient(colors: [.clear, Palette.hover, .clear], startPoint: .leading, endPoint: .trailing)
-              .frame(width: proxy.size.width * 0.6)
-              .offset(x: phase * proxy.size.width)
-          }
-          .clipped()
-        }
-      }
+      .shimmer(Palette.hover)
       .frame(height: height)
-      .onAppear {
-        guard !reduceMotion else { return }
-        withAnimation(.linear(duration: 1.4).repeatForever(autoreverses: false)) { phase = 1.4 }
-      }
       .accessibilityHidden(true)
   }
+}
+
+/// A band of `color` that sweeps across the view every 1.4s; none under Reduce Motion.
+struct Shimmer: ViewModifier {
+  let color: Color
+
+  @Environment(\.accessibilityReduceMotion) private var reduceMotion
+  @State private var phase: CGFloat = -1
+
+  func body(content: Content) -> some View {
+    content.overlay {
+      if !reduceMotion {
+        GeometryReader { proxy in
+          LinearGradient(colors: [.clear, color, .clear], startPoint: .leading, endPoint: .trailing)
+            .frame(width: proxy.size.width * 0.6)
+            .offset(x: phase * proxy.size.width)
+        }
+        .clipped()
+        .allowsHitTesting(false)
+        .onAppear {
+          withAnimation(.linear(duration: 1.4).repeatForever(autoreverses: false)) { phase = 1.4 }
+        }
+      }
+    }
+  }
+}
+
+extension View {
+  func shimmer(_ color: Color) -> some View { modifier(Shimmer(color: color)) }
 }
 
 /// A value over a small label, with a coloured rule on its left.
