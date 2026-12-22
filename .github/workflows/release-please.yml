@@ -99,19 +99,27 @@ jobs:
 
       - name: Build the DMG
         id: dmg
+        uses: ./.github/actions/dmg
+        with:
+          identity: ${{ secrets.DEVELOPER_ID_APPLICATION }}
+
+      # notarytool waits for the verdict; stapling fails unless the DMG was accepted.
+      - name: Notarize the DMG
         env:
-          VERSION: ${{ needs.release-please.outputs.tag_name }}
-          DEVELOPER_ID_APPLICATION: ${{ secrets.DEVELOPER_ID_APPLICATION }}
+          DMG: ${{ steps.dmg.outputs.dmg }}
           APPLE_ID: ${{ secrets.APPLE_ID }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
           APPLE_APP_PASSWORD: ${{ secrets.APPLE_APP_PASSWORD }}
-        run: macos/scripts/build-dmg.sh
+        run: |
+          xcrun notarytool submit "$DMG" --wait \
+            --apple-id "$APPLE_ID" --team-id "$APPLE_TEAM_ID" --password "$APPLE_APP_PASSWORD"
+          xcrun stapler staple "$DMG"
 
       - name: Upload the DMG to the release
         env:
           GH_TOKEN: ${{ github.token }}
           DMG: ${{ steps.dmg.outputs.dmg }}
-        run: gh release upload "$TAG" "$DMG" "$DMG.sha256" --clobber --repo "$GITHUB_REPOSITORY"
+        run: gh release upload "$TAG" "$DMG" --clobber --repo "$GITHUB_REPOSITORY"
 
       - name: Remove the signing keychain
         if: always()

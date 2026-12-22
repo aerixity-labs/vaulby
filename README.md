@@ -200,8 +200,6 @@ go run ./cmd/vaulby status     # run any command from source
 brew install xcodegen
 xcodegen generate --spec macos/project.yml
 xcodebuild test -project macos/Vaulby.xcodeproj -scheme Vaulby -destination 'platform=macOS,arch=arm64'
-
-macos/scripts/build-dmg.sh          # signed (or ad-hoc) DMG in dist/
 ```
 
 `lefthook install` sets up the pre-push hook (golangci-lint, which also checks formatting, and `go test -race`). Releases, signing and notarization are described in [docs/macos-distribution.md](docs/macos-distribution.md).

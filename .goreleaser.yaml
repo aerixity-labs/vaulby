@@ -1,5 +1,5 @@
 # CLI binaries and the Homebrew tap only: release-please owns the tag, release
-# and notes, and the app's DMG comes from macos/scripts/build-dmg.sh.
+# and notes, and the app's DMG comes from .github/actions/dmg.
 version: 2
 
 project_name: vaulby

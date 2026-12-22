@@ -50,9 +50,15 @@ targets:
           fi
           cd "${SRCROOT}/.."
           mkdir -p "${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/Helpers"
+          engine="${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/Helpers/vaulby"
           CGO_ENABLED=0 GOARCH=arm64 go build -trimpath \
-            -ldflags "-s -w -X main.version=${MARKETING_VERSION}" \
-            -o "${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/Helpers/vaulby" ./cmd/vaulby
+            -ldflags "-s -w -X main.version=${MARKETING_VERSION}" -o "$engine" ./cmd/vaulby
+          # Xcode signs the app but not code a script put inside it. The engine runs alone
+          # under launchd, so it gets the hardened runtime and no entitlements.
+          if [ "${CODE_SIGNING_ALLOWED}" = YES ]; then
+            codesign --force --options runtime --identifier com.aerixity.Vaulby.engine \
+              --sign "${EXPANDED_CODE_SIGN_IDENTITY:--}" ${OTHER_CODE_SIGN_FLAGS:-} "$engine"
+          fi
         outputFiles:
           - $(TARGET_BUILD_DIR)/$(CONTENTS_FOLDER_PATH)/Helpers/vaulby
 
