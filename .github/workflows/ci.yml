@@ -5,22 +5,66 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
-  checks:
+  go:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
 
-      - uses: pnpm/action-setup@v4
-
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-go@v7
         with:
-          node-version: 22
-          cache: pnpm
+          go-version-file: go.mod
 
-      - run: pnpm install --frozen-lockfile
+      - name: go mod tidy
+        run: go mod tidy -diff
 
-      - run: pnpm run format:check
-      - run: pnpm run lint
-      - run: pnpm run typecheck
-      - run: pnpm run test
+      - uses: golangci/golangci-lint-action@v10
+        with:
+          version: v2.16
+
+      - name: go test
+        run: go test -race -shuffle=on ./...
+
+      - uses: golang/govulncheck-action@v1
+        with:
+          go-version-file: go.mod
+
+  macos:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+
+      - name: Install tools
+        run: brew install xcodegen create-dmg
+
+      - name: Generate the Xcode project
+        run: xcodegen generate --spec macos/project.yml
+
+      - name: xcodebuild test
+        run: >-
+          xcodebuild test
+          -project macos/Vaulby.xcodeproj
+          -scheme Vaulby
+          -destination 'platform=macOS,arch=arm64'
+          -derivedDataPath macos/build/DerivedData
+          CODE_SIGNING_ALLOWED=NO
+
+      - name: Build the DMG (ad-hoc signed)
+        id: dmg
+        run: macos/scripts/build-dmg.sh
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Vaulby-dmg
+          path: |
+            ${{ steps.dmg.outputs.dmg }}
+            ${{ steps.dmg.outputs.dmg }}.sha256
+          if-no-files-found: error
+          retention-days: 14
