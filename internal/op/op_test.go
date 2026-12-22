@@ -170,7 +170,7 @@ func TestClient_ListItems(t *testing.T) {
 
 	items, err := client(runner).ListItems(t.Context(), "vault-123")
 	require.NoError(t, err)
-	assert.Equal(t, []op.ItemSummary{{ID: "i1", Title: "Item 1"}}, items)
+	assert.Equal(t, []op.ItemSummary{{ID: "i1"}}, items)
 	assert.Equal(t, []string{"op item list --vault vault-123 --format json --cache"}, runner.Lines())
 }
 

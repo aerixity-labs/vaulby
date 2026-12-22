@@ -34,8 +34,7 @@ func VaultNames(vaults []Vault) []string {
 
 // ItemSummary is an item as listed by `op item list`.
 type ItemSummary struct {
-	ID    string `json:"id"`
-	Title string `json:"title"`
+	ID string `json:"id"`
 }
 
 // Client runs `op`. Token, when set, overrides the environment's token; the
