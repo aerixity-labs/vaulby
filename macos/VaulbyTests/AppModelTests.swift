@@ -49,6 +49,21 @@ struct BackupTaskTests {
     #expect(run.vaults.first?.done == 500)
   }
 
+  @Test func `events arrive while the engine is still running`() async throws {
+    let script = FileManager.default.temporaryDirectory.appending(path: "vaulby-\(UUID().uuidString)")
+    defer { try? FileManager.default.removeItem(at: script) }
+    let body = "#!/bin/sh\nsleep 0.5\necho '{\"type\":\"vaults\",\"vaults\":[\"Work\"]}'\nsleep 3\n"
+    try Data(body.utf8).write(to: script)
+    try FileManager.default.setAttributes([.posixPermissions: 0o700], ofItemAtPath: script.path)
+
+    let started = ContinuousClock.now
+    for try await event in EngineClient(executableURL: script).events(["backup"]) {
+      #expect(event == .vaults(["Work"]))
+      #expect(started.duration(to: .now) < .seconds(2))
+      break
+    }
+  }
+
   @Test func `a cancelled command throws CancellationError, not a missing result`() async {
     let engine = FakeEngine.client(hanging: ["status"])
     let task = Task { try await engine.result(EngineStatus.self, ["status"]) }

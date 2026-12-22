@@ -133,12 +133,11 @@ nonisolated struct EngineClient: Sendable {
     }
   }
 
+  // A second FileHandle.bytes reader would hold stdout's events back until the engine
+  // exits, so stderr gets a plain blocking read on its own queue.
   private static func readAll(_ handle: FileHandle) async -> String {
-    var data = Data()
-    do {
-      for try await byte in handle.bytes { data.append(byte) }
-    } catch {
-      return ""
+    let data = await withCheckedContinuation { continuation in
+      DispatchQueue.global().async { continuation.resume(returning: handle.readDataToEndOfFile()) }
     }
     return String(decoding: data, as: UTF8.self).trimmingCharacters(in: .whitespacesAndNewlines)
   }
