@@ -1,0 +1,110 @@
+[
+  {
+    "name": "My Personal Vault!",
+    "slug": "my-personal-vault"
+  },
+  {
+    "name": "Vault---Name",
+    "slug": "vault-name"
+  },
+  {
+    "name": "!Hello World!",
+    "slug": "hello-world"
+  },
+  {
+    "name": "Private",
+    "slug": "private"
+  },
+  {
+    "name": "",
+    "slug": ""
+  },
+  {
+    "name": "---",
+    "slug": ""
+  },
+  {
+    "name": "-lead",
+    "slug": "lead"
+  },
+  {
+    "name": "trail-",
+    "slug": "trail"
+  },
+  {
+    "name": "a--b",
+    "slug": "a-b"
+  },
+  {
+    "name": "UPPER_case-123",
+    "slug": "upper-case-123"
+  },
+  {
+    "name": "  spaced  out  ",
+    "slug": "spaced-out"
+  },
+  {
+    "name": "tab\there",
+    "slug": "tab-here"
+  },
+  {
+    "name": "new\nline",
+    "slug": "new-line"
+  },
+  {
+    "name": "Émile's Vault",
+    "slug": "mile-s-vault"
+  },
+  {
+    "name": "İstanbul",
+    "slug": "i-stanbul"
+  },
+  {
+    "name": "İİ",
+    "slug": "i-i"
+  },
+  {
+    "name": "Straße",
+    "slug": "stra-e"
+  },
+  {
+    "name": "Kelvin",
+    "slug": "kelvin"
+  },
+  {
+    "name": "ǅ",
+    "slug": ""
+  },
+  {
+    "name": "ΣΑΣ",
+    "slug": ""
+  },
+  {
+    "name": "Ⅻ",
+    "slug": ""
+  },
+  {
+    "name": "ﬀ",
+    "slug": ""
+  },
+  {
+    "name": "ＡＢＣ",
+    "slug": ""
+  },
+  {
+    "name": "日本語",
+    "slug": ""
+  },
+  {
+    "name": "🔐 Secrets 🔐",
+    "slug": "secrets"
+  },
+  {
+    "name": "Shared/Family",
+    "slug": "shared-family"
+  },
+  {
+    "name": "dots.and.more",
+    "slug": "dots-and-more"
+  }
+]

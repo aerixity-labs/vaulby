@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<!--
+  Hardened runtime, no App Sandbox: the app runs the 1Password CLI, installs a
+  LaunchAgent in ~/Library/LaunchAgents and writes backups to a folder the user
+  picks, none of which a sandboxed app may do. The Go engine needs no runtime
+  exceptions (no JIT, no unsigned memory).
+-->
+<dict/>
+</plist>

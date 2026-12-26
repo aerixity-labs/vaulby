@@ -1,0 +1,47 @@
+name: Build the DMG
+description: Archives Vaulby.app, signed with a Developer ID or ad-hoc, and packs dist/Vaulby-<version>-arm64.dmg.
+
+inputs:
+  identity:
+    description: Developer ID Application identity in the keychain; empty signs ad-hoc.
+    default: ""
+
+outputs:
+  dmg:
+    description: Path of the DMG.
+    value: ${{ steps.pack.outputs.dmg }}
+
+runs:
+  using: composite
+  steps:
+    - name: Archive the app
+      shell: bash
+      env:
+        IDENTITY: ${{ inputs.identity }}
+      run: |
+        xcodegen generate --spec macos/project.yml --quiet
+        xcodebuild archive -quiet -project macos/Vaulby.xcodeproj -scheme Vaulby \
+          -destination generic/platform=macOS -archivePath macos/build/Vaulby.xcarchive \
+          CURRENT_PROJECT_VERSION="$(git rev-list --count HEAD)" \
+          CODE_SIGN_IDENTITY="${IDENTITY:--}" OTHER_CODE_SIGN_FLAGS="${IDENTITY:+--timestamp}"
+        codesign --verify --deep --strict macos/build/Vaulby.xcarchive/Products/Applications/Vaulby.app
+
+    - name: Pack the DMG
+      id: pack
+      shell: bash
+      env:
+        IDENTITY: ${{ inputs.identity }}
+      run: |
+        app=macos/build/Vaulby.xcarchive/Products/Applications/Vaulby.app
+        version="$(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")"
+        dmg="dist/Vaulby-$version-arm64.dmg"
+        mkdir -p dist macos/build/dmg-root
+        ditto "$app" macos/build/dmg-root/Vaulby.app
+        # The window is the 660x400 background plus Finder's title bar; the icon
+        # positions match the label plates in macos/dmg/background.svg.
+        create-dmg --volname Vaulby --volicon macos/dmg/VolumeIcon.icns \
+          --background macos/dmg/background.tiff --window-pos 200 120 --window-size 660 428 \
+          --icon-size 128 --text-size 13 --icon Vaulby.app 180 216 --hide-extension Vaulby.app \
+          --app-drop-link 480 216 --no-internet-enable "$dmg" macos/build/dmg-root
+        if [ -n "$IDENTITY" ]; then codesign --timestamp --sign "$IDENTITY" "$dmg"; fi
+        echo "dmg=$dmg" >> "$GITHUB_OUTPUT"

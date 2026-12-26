@@ -1,0 +1,457 @@
+[
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "a",
+        "primary": false,
+        "href": "https://first.example"
+      },
+      {
+        "label": "b",
+        "primary": false,
+        "href": "https://second.example"
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f1",
+        "type": "STRING",
+        "purpose": "USERNAME",
+        "label": "username",
+        "value": "user@example.com"
+      },
+      {
+        "id": "f2",
+        "type": "CONCEALED",
+        "purpose": "PASSWORD",
+        "label": "password",
+        "value": "s3cret"
+      },
+      {
+        "id": "f3",
+        "type": "STRING",
+        "purpose": "NOTES",
+        "label": "notesPlain",
+        "value": "Some notes here"
+      },
+      {
+        "id": "f4",
+        "type": "OTP",
+        "label": "one-time password",
+        "value": "otpauth://totp/example?secret=ABC123"
+      }
+    ]
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "a",
+        "primary": false,
+        "href": "https://first.example"
+      },
+      {
+        "label": "b",
+        "primary": true,
+        "href": "https://primary.example"
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f1",
+        "type": "STRING",
+        "purpose": "USERNAME",
+        "label": "username",
+        "value": "user@example.com"
+      },
+      {
+        "id": "f2",
+        "type": "CONCEALED",
+        "purpose": "PASSWORD",
+        "label": "password",
+        "value": "s3cret"
+      },
+      {
+        "id": "f3",
+        "type": "STRING",
+        "purpose": "NOTES",
+        "label": "notesPlain",
+        "value": "Some notes here"
+      },
+      {
+        "id": "f4",
+        "type": "OTP",
+        "label": "one-time password",
+        "value": "otpauth://totp/example?secret=ABC123"
+      }
+    ]
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "a",
+        "primary": false,
+        "href": "https://first.example"
+      },
+      {
+        "label": "b",
+        "primary": true
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f1",
+        "type": "STRING",
+        "purpose": "USERNAME",
+        "label": "username",
+        "value": "user@example.com"
+      },
+      {
+        "id": "f2",
+        "type": "CONCEALED",
+        "purpose": "PASSWORD",
+        "label": "password",
+        "value": "s3cret"
+      },
+      {
+        "id": "f3",
+        "type": "STRING",
+        "purpose": "NOTES",
+        "label": "notesPlain",
+        "value": "Some notes here"
+      },
+      {
+        "id": "f4",
+        "type": "OTP",
+        "label": "one-time password",
+        "value": "otpauth://totp/example?secret=ABC123"
+      }
+    ]
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "a",
+        "primary": false,
+        "href": "https://first.example"
+      },
+      {
+        "label": "b",
+        "primary": true,
+        "href": ""
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f1",
+        "type": "STRING",
+        "purpose": "USERNAME",
+        "label": "username",
+        "value": "user@example.com"
+      },
+      {
+        "id": "f2",
+        "type": "CONCEALED",
+        "purpose": "PASSWORD",
+        "label": "password",
+        "value": "s3cret"
+      },
+      {
+        "id": "f3",
+        "type": "STRING",
+        "purpose": "NOTES",
+        "label": "notesPlain",
+        "value": "Some notes here"
+      },
+      {
+        "id": "f4",
+        "type": "OTP",
+        "label": "one-time password",
+        "value": "otpauth://totp/example?secret=ABC123"
+      }
+    ]
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "a",
+        "primary": false,
+        "href": "https://first.example"
+      },
+      {
+        "label": "b",
+        "primary": true,
+        "href": null
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f1",
+        "type": "STRING",
+        "purpose": "USERNAME",
+        "label": "username",
+        "value": "user@example.com"
+      },
+      {
+        "id": "f2",
+        "type": "CONCEALED",
+        "purpose": "PASSWORD",
+        "label": "password",
+        "value": "s3cret"
+      },
+      {
+        "id": "f3",
+        "type": "STRING",
+        "purpose": "NOTES",
+        "label": "notesPlain",
+        "value": "Some notes here"
+      },
+      {
+        "id": "f4",
+        "type": "OTP",
+        "label": "one-time password",
+        "value": "otpauth://totp/example?secret=ABC123"
+      }
+    ]
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "a",
+        "primary": true
+      },
+      {
+        "label": "b"
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f1",
+        "type": "STRING",
+        "purpose": "USERNAME",
+        "label": "username",
+        "value": "user@example.com"
+      },
+      {
+        "id": "f2",
+        "type": "CONCEALED",
+        "purpose": "PASSWORD",
+        "label": "password",
+        "value": "s3cret"
+      },
+      {
+        "id": "f3",
+        "type": "STRING",
+        "purpose": "NOTES",
+        "label": "notesPlain",
+        "value": "Some notes here"
+      },
+      {
+        "id": "f4",
+        "type": "OTP",
+        "label": "one-time password",
+        "value": "otpauth://totp/example?secret=ABC123"
+      }
+    ]
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "a",
+        "primary": "yes",
+        "href": "https://truthy.example"
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f1",
+        "type": "STRING",
+        "purpose": "USERNAME",
+        "label": "username",
+        "value": "user@example.com"
+      },
+      {
+        "id": "f2",
+        "type": "CONCEALED",
+        "purpose": "PASSWORD",
+        "label": "password",
+        "value": "s3cret"
+      },
+      {
+        "id": "f3",
+        "type": "STRING",
+        "purpose": "NOTES",
+        "label": "notesPlain",
+        "value": "Some notes here"
+      },
+      {
+        "id": "f4",
+        "type": "OTP",
+        "label": "one-time password",
+        "value": "otpauth://totp/example?secret=ABC123"
+      }
+    ]
+  },
+  {
+    "id": "item-1",
+    "title": "My Login",
+    "category": "LOGIN",
+    "version": 1,
+    "vault": {
+      "id": "vault-1",
+      "name": "Personal"
+    },
+    "urls": [
+      {
+        "label": "a",
+        "primary": 0,
+        "href": "https://zero.example"
+      },
+      {
+        "label": "b",
+        "primary": 1,
+        "href": "https://one.example"
+      }
+    ],
+    "tags": [
+      "work",
+      "important"
+    ],
+    "favorite": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z",
+    "fields": [
+      {
+        "id": "f1",
+        "type": "STRING",
+        "purpose": "USERNAME",
+        "label": "username",
+        "value": "user@example.com"
+      },
+      {
+        "id": "f2",
+        "type": "CONCEALED",
+        "purpose": "PASSWORD",
+        "label": "password",
+        "value": "s3cret"
+      },
+      {
+        "id": "f3",
+        "type": "STRING",
+        "purpose": "NOTES",
+        "label": "notesPlain",
+        "value": "Some notes here"
+      },
+      {
+        "id": "f4",
+        "type": "OTP",
+        "label": "one-time password",
+        "value": "otpauth://totp/example?secret=ABC123"
+      }
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+# CLI binaries and the Homebrew tap only: release-please owns the tag, release
+# and notes, and the app's DMG comes from .github/actions/dmg.
+version: 2
+
+project_name: vaulby
+
+builds:
+  - id: vaulby
+    main: ./cmd/vaulby
+    binary: vaulby
+    env:
+      - CGO_ENABLED=0
+    goos:
+      - darwin
+    goarch:
+      - arm64
+      - amd64
+    flags:
+      - -trimpath
+    ldflags:
+      - -s -w -X main.version={{ .Version }}
+    mod_timestamp: "{{ .CommitTimestamp }}"
+
+archives:
+  - id: vaulby
+    ids: [vaulby]
+    formats: [tar.gz]
+    name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+    files:
+      - README.md
+      - LICENSE
+
+checksum:
+  name_template: checksums.txt
+
+# release-please writes CHANGELOG.md and the release notes.
+changelog:
+  disable: true
+
+release:
+  mode: keep-existing
+
+homebrew_casks:
+  - name: vaulby
+    ids: [vaulby]
+    binaries: [vaulby]
+    homepage: https://github.com/aerixity-labs/vaulby
+    description: Scheduled backups of 1Password vaults to local JSON and CSV
+    license: MIT
+    repository:
+      owner: aerixity-labs
+      name: homebrew-tap
+      token: "{{ .Env.HOMEBREW_TAP_GITHUB_TOKEN }}"
+    directory: Casks
+    commit_msg_template: "vaulby {{ .Tag }}"
+    # Prereleases are not pushed to the tap.
+    skip_upload: auto
+    caveats: |
+      vaulby needs the 1Password CLI:
+        brew install 1password-cli
+    # The binary isn't notarized, so drop Homebrew's quarantine or Gatekeeper
+    # blocks the first run.
+    hooks:
+      post:
+        install_steps: |
+          run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{ .StagedPath }}/vaulby"]

@@ -1,0 +1,2 @@
+Title	Url	Username	Password	OTPAuth	Favorite	Archived	Tags	Notes
+bad � half	https://example.com	user@example.com	s3cret	otpauth://totp/example?secret=ABC123	true	false	work;important	Some notes here

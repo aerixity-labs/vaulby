@@ -1,0 +1,187 @@
+{
+  "home": "/Users/test",
+  "backupRoot": [
+    {
+      "env": null,
+      "root": "/Users/test/Library/Mobile Documents/com~apple~CloudDocs/Documents/security/vaulby-backups"
+    },
+    {
+      "env": "",
+      "root": "/Users/test/Library/Mobile Documents/com~apple~CloudDocs/Documents/security/vaulby-backups"
+    },
+    {
+      "env": "   ",
+      "root": "/Users/test/Library/Mobile Documents/com~apple~CloudDocs/Documents/security/vaulby-backups"
+    },
+    {
+      "env": "/Volumes/Backups/1password",
+      "root": "/Volumes/Backups/1password"
+    },
+    {
+      "env": "~/backups/1password",
+      "root": "/Users/test/backups/1password"
+    },
+    {
+      "env": "~",
+      "root": "/Users/test"
+    },
+    {
+      "env": "~/",
+      "root": "/Users/test/"
+    },
+    {
+      "env": "  /tmp/backups  ",
+      "root": "/tmp/backups"
+    },
+    {
+      "env": "~/a/../b",
+      "root": "/Users/test/a/../b"
+    },
+    {
+      "env": "~\\win",
+      "root": "/Users/test\\win"
+    },
+    {
+      "env": "relative/dir",
+      "root": "relative/dir"
+    },
+    {
+      "env": "~nobody-vaulby/x",
+      "root": "~nobody-vaulby/x"
+    },
+    {
+      "env": "/tmp/trailing/",
+      "root": "/tmp/trailing/"
+    },
+    {
+      "env": " /tmp/nbsp ",
+      "root": "/tmp/nbsp"
+    },
+    {
+      "env": "﻿/tmp/bom",
+      "root": "/tmp/bom"
+    },
+    {
+      "env": "/tmp/nel",
+      "root": "/tmp/nel"
+    },
+    {
+      "env": "\t~/tabbed\n",
+      "root": "/Users/test/tabbed"
+    }
+  ],
+  "intervalDays": [
+    {
+      "env": null,
+      "days": 0
+    },
+    {
+      "env": "",
+      "days": 0
+    },
+    {
+      "env": "14",
+      "days": 14
+    },
+    {
+      "env": " 14 ",
+      "days": 14
+    },
+    {
+      "env": "0",
+      "days": 0
+    },
+    {
+      "env": "-5",
+      "days": 0
+    },
+    {
+      "env": "abc",
+      "days": 0
+    },
+    {
+      "env": "1.5",
+      "days": 1.5
+    },
+    {
+      "env": "14.0",
+      "days": 14
+    },
+    {
+      "env": "13.0001",
+      "days": 13.0001
+    },
+    {
+      "env": "1e1",
+      "days": 10
+    },
+    {
+      "env": "0x10",
+      "days": 16
+    },
+    {
+      "env": "0X1f",
+      "days": 31
+    },
+    {
+      "env": "0b11",
+      "days": 3
+    },
+    {
+      "env": "0o17",
+      "days": 15
+    },
+    {
+      "env": "+7",
+      "days": 7
+    },
+    {
+      "env": "-0",
+      "days": 0
+    },
+    {
+      "env": ".5",
+      "days": 0.5
+    },
+    {
+      "env": "7.",
+      "days": 7
+    },
+    {
+      "env": "Infinity",
+      "days": 0
+    },
+    {
+      "env": "1e400",
+      "days": 0
+    },
+    {
+      "env": "7days",
+      "days": 0
+    },
+    {
+      "env": "1_000",
+      "days": 0
+    },
+    {
+      "env": "0x1p4",
+      "days": 0
+    },
+    {
+      "env": " 7 ",
+      "days": 7
+    },
+    {
+      "env": "﻿7",
+      "days": 7
+    },
+    {
+      "env": "7",
+      "days": 0
+    },
+    {
+      "env": "NaN",
+      "days": 0
+    }
+  ]
+}

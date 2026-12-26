@@ -1,0 +1,7 @@
+Title	Url	Username	Password	OTPAuth	Favorite	Archived	Tags	Notes
+42	https://example.com	42	1.5	false	true	false	a;1;;true;2.5	true
+My Login	https://example.com	1e+21	1e-7	123456789012345680000	true	false	work;important	0.000001
+My Login	https://example.com	0	-12.75	a,1,,b,c,[object Object]	true	false	work;important	[object Object]
+My Login	https://example.com	5e-324	1.7976931348623157e+308		true	false	work;important	
+My Login	https://example.com	0.30000000000000004	100		true	false	work;important	
+My Login	https://example.com				true	false	work;important	

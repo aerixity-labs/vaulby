@@ -1,187 +1,211 @@
-# GetReflect
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/vaulby-logo-on-dark.svg">
+    <img src="docs/vaulby-logo-on-light.svg" alt="Vaulby" width="240">
+  </picture>
+</h1>
 
-> Automatic, scheduled backups of your 1Password vaults — on your own Mac.
+**1Password backups**
 
-[![CI](https://github.com/dm3yb/get-reflect/actions/workflows/ci.yml/badge.svg)](https://github.com/dm3yb/get-reflect/actions/workflows/ci.yml)
+> Automatic, scheduled backups of your 1Password vaults, on your own Mac.
+
+[![CI](https://github.com/aerixity-labs/vaulby/actions/workflows/ci.yml/badge.svg)](https://github.com/aerixity-labs/vaulby/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Platform: macOS](https://img.shields.io/badge/platform-macOS-lightgrey)
 
 ## What this does
 
-GetReflect is a small command-line tool for macOS that makes **automatic, scheduled backups of your 1Password vaults to local files** — so you keep your own copy of your passwords instead of relying solely on 1Password's servers and your account staying accessible.
+Vaulby makes **automatic, scheduled backups of your 1Password vaults to local files**, so you keep your own copy of your passwords instead of relying only on 1Password's servers and on your account staying accessible.
 
-On the schedule you choose (daily, weekly, or monthly — including intervals like *every 2 weeks*), it logs in with a read-only 1Password Service Account, reads every item from each vault you've granted it, and saves two files per vault into a dated folder:
+It comes two ways, sharing one engine and one configuration:
 
-- **`backup.json`** — the complete data for every item (all fields, sections, URLs, tags, metadata). The faithful, full record.
-- **`backup.csv`** — a flattened, spreadsheet-friendly table of the common login fields (title, URL, username, password, one-time-password seed, notes), in the same column layout as 1Password's own CSV export.
+- **The Vaulby app**: a menu bar app for macOS 14+ on Apple Silicon, with guided setup, live backup progress, history and notifications.
+- **The `vaulby` CLI**: the same engine as a command-line tool, for scripting or if you prefer the terminal.
 
-By default the files land in your **iCloud Drive**, so backups sync across your devices automatically. You can point it at any folder instead (e.g. an external drive).
+On the schedule you choose (daily, weekly or monthly, including intervals such as *every 2 weeks*), it signs in with a read-only 1Password Service Account, reads every item from each vault you've granted it, and saves two files per vault into a dated folder:
+
+- **`backup.json`**: the complete data for every item (all fields, sections, URLs, tags, metadata), exactly as 1Password returns it.
+- **`backup.csv`**: a flattened, tab-separated table of the common login fields (title, URL, username, password, one-time-password seed, notes), in the same column layout as 1Password's own CSV export.
+
+By default the files go to your **iCloud Drive**. You can choose any other folder, such as an external drive.
 
 ### Why you might want it
 
-- **Disaster recovery** — if you ever lose access to your 1Password account, you still have a readable, offline copy of your logins.
-- **It runs itself** — macOS's built-in scheduler (`launchd`) triggers it in the background. No app to keep open, nothing to remember.
-- **You stay in control of where the data lives** — backups are plain files on your own machine and cloud, not a third-party service.
+- **Disaster recovery**: if you lose access to your 1Password account, you still have a readable, offline copy of your logins.
+- **It runs itself**: macOS's scheduler (`launchd`) runs the backup in the background. The app doesn't need to be open.
+- **Fully local**: no servers, no account, no analytics. Vaulby talks only to 1Password, through 1Password's own CLI.
 
 ### What you should know
 
-The backup files contain your **actual passwords and TOTP secrets in plain text**. That's the point — they're a usable backup — but it means the destination folder is as sensitive as your vault itself. GetReflect writes files owner-only (`0600`) inside owner-only folders (`0700`); if you use the iCloud Drive default, the files still sync to Apple's cloud. Service accounts also **cannot** read your Personal/Private/Employee or default Shared vaults — only custom vaults you explicitly grant.
+The backup files contain your **actual passwords and TOTP secrets in plain text**. That's the point (they're a usable backup), but the destination folder is as sensitive as your vault. Vaulby writes files owner-only (`0600`) inside owner-only folders (`0700`). With the iCloud Drive default, the files also sync to Apple's cloud. Service accounts **cannot** read your Personal, Private, Employee or default Shared vaults, only custom vaults you explicitly grant.
 
-## Prerequisites
+## Install
 
-- macOS
-- Node.js >= 20.12
-- A [1Password Service Account](https://my.1password.com) with read access to the vaults you want backed up
+### The app
 
-The 1Password CLI itself is optional to pre-install — the setup wizard offers to install it via Homebrew when it's missing.
+Download `Vaulby-<version>-arm64.dmg` from the [latest release](https://github.com/aerixity-labs/vaulby/releases/latest), open it and drag Vaulby to Applications. On first launch it walks you through setup:
 
-## Quick start
+1. What Vaulby does and what stays on your Mac.
+2. The 1Password CLI: detected, or installed with Homebrew in one click.
+3. Your service account token, verified live with the vaults it can see.
+4. Where backups go.
+5. How often they run.
+6. Notifications and Open at login (macOS asks for notification permission only if you turn them on).
+7. Review, then save. Optionally run your first backup straight away.
 
-### 1. Create a Service Account
+You can walk through it again from **General → Run setup again** in the Vaulby window.
 
-1. Go to **my.1password.com → Developer → Service Accounts**
-2. Create a new service account (e.g. `backup-agent`)
-3. Grant **read-only** access to each vault you want backed up
-4. Copy the token immediately — it's shown only once
+If a release is not notarized, macOS blocks the first launch. Open **System Settings → Privacy & Security** and choose **Open Anyway**. See [docs/macos-distribution.md](docs/macos-distribution.md).
 
-### 2. Run the wizard
-
-```bash
-npx get-reflect
-```
-
-That's it. The guided wizard does the rest:
-
-- checks for the 1Password CLI and offers to **install it via Homebrew** if missing,
-- **verifies your token live** the moment you paste it (and shows which vaults it can see),
-- asks where to store backups (iCloud Drive default or a custom path),
-- asks how often to run — daily / weekly / monthly, each with an **"every N"** interval (e.g. *every 2 weeks*),
-- writes the config file (owner-only, `0600`, in `~/.config/get-reflect/`),
-- generates and **installs the launchd scheduler**, and
-- offers to **run your first backup right away**.
-
-For repeated use, install it globally — `npm install -g get-reflect` — and the `get-reflect` command is always available.
-
-### 3. Check on it anytime
+### The CLI
 
 ```bash
-npx get-reflect status
+brew install aerixity-labs/tap/vaulby
+vaulby            # guided setup in the terminal
 ```
 
+> Vaulby used to be called get-reflect, and its npm package (`npx get-reflect`) is retired. The first time the app or the `vaulby` command runs, it moves an existing get-reflect setup over: `~/.config/get-reflect` becomes `~/.config/vaulby`, the schedule is reinstalled as `com.user.vaulby` with the same times, and backups stay where they are.
+
+### Create a service account
+
+1. Go to **my.1password.com → Developer → Service Accounts**.
+2. Create a service account (e.g. `backup-agent`).
+3. Grant **read-only** access to each vault you want backed up.
+4. Copy the token immediately; it's shown only once.
+
+## The app
+
+- **Menu bar**: status at a glance (up to date, backing up, needs attention), the next and last backup, vault count and size, where backups are saved, and **Back up now** with per-vault progress. The popover closes when an action opens a window, Finder or the log.
+- **One window** with a sidebar:
+  - **Backups**: every dated backup with its vaults and sizes, Open in Finder, and deleting a single backup (after a confirmation). Backups the next cleanup will remove are marked.
+  - **Schedule**: turning automatic backups on or off, the destination, the schedule, and cleanup of old backups (on or off, and the age in days, weeks or months).
+  - **Account**: the 1Password CLI and the service account (check access, replace the token).
+  - **General**: open at login, notifications, run setup again.
+  - **About**: the command-line tool and diagnostics (app and engine versions, log, config file).
+- **Notifications** (optional): after scheduled backups that fail, and after successful ones if you turn that on.
+
+App preferences live in the app's defaults. Everything that controls backups lives in the shared config file.
+
+## CLI commands
+
+| Command                     | What it does                                                        |
+| --------------------------- | ------------------------------------------------------------------- |
+| `vaulby` / `setup`     | Guided setup: prerequisites, token, destination, schedule, agent.   |
+| `vaulby backup`        | Back up all vaults now (always runs, ignores the interval).         |
+| `vaulby status`        | Scheduler state, backup root, last backup, interval, retention.     |
+| `vaulby history`       | Past backups, newest first, with vaults and sizes.                  |
+| `vaulby show-token`    | Print the saved service account token.                              |
+| `vaulby delete <date>` | Permanently delete one dated backup, e.g. `2026-11-29`. Asks first. |
+| `vaulby uninstall`     | Remove the scheduled agent (keeps config and all backup files).     |
+
+Every command also accepts `--json`, which prints newline-delimited JSON events instead of text. The app uses this mode; see [docs/json-contract.md](docs/json-contract.md).
+
 ```
-┌  🔐 GetReflect — Status
+$ vaulby status
+┌  Vaulby status
 │
-●  Scheduler
-│  Agent: loaded (com.user.get-reflect)
-│  Log: ~/Library/Logs/get-reflect.log
+◇  Scheduler
+│  Agent: loaded (com.user.vaulby)
+│  Log: ~/Library/Logs/vaulby.log
+│  Schedule: Every 2 weeks on Sunday at 03:00
 │
-●  Backups
-│  Root: ~/Library/Mobile Documents/com~apple~CloudDocs/Documents/security/get-reflect-backups
-│  Last backup: 2026-06-11
-│  Interval gating: every 14 day(s)
+◇  Backups
+│  Root: ~/Library/Mobile Documents/com~apple~CloudDocs/Documents/security/vaulby-backups
+│  Last backup: 2026-11-29
+│  Interval gating: every 14 days
 │
-└  ✔ Status — 2026-06-12 10:00:00
-```
-
-## Commands
-
-| Command                 | What it does                                                       |
-| ----------------------- | ------------------------------------------------------------------ |
-| `get-reflect` / `setup` | Guided onboarding: prerequisites, token, schedule, agent install.  |
-| `get-reflect backup`    | Back up all vaults right now (always runs, ignores the interval).  |
-| `get-reflect status`    | Show scheduler state, backup root, last backup, gating interval.   |
-| `get-reflect uninstall` | Remove the scheduled agent (keeps config and all backup files).    |
-
-(Prefix with `npx ` if you haven't installed globally.)
-
-## Manual setup (without the wizard)
-
-Configuration lives in `~/.config/get-reflect/config.env` (env format). Create it owner-only:
-
-```bash
-mkdir -p ~/.config/get-reflect && chmod 700 ~/.config/get-reflect
-touch ~/.config/get-reflect/config.env && chmod 600 ~/.config/get-reflect/config.env
-```
-
-Set at least the service account token (and optionally `BACKUP_PATH` / `BACKUP_INTERVAL_DAYS`):
-
-```
-OP_SERVICE_ACCOUNT_TOKEN=ops_...your_token...
-```
-
-Then run `get-reflect setup` anyway when you want the scheduler — or manage launchd by hand:
-
-```bash
-launchctl list | grep get-reflect            # verify it's active
-launchctl start com.user.get-reflect        # trigger a scheduled run now
-tail -f ~/Library/Logs/get-reflect.log      # watch the log
+└  ✔ Status – 2026-12-21 10:00:00
 ```
 
 ## Interval schedules (e.g. every 2 weeks)
 
-launchd's `StartCalendarInterval` is calendar-based and can't natively express "every other week". To support intervals, the scheduler fires on its base cadence (e.g. weekly on the chosen day/time) while the backup script skips runs until `BACKUP_INTERVAL_DAYS` have elapsed since the last backup:
+launchd's `StartCalendarInterval` is calendar-based and can't express "every other week". So the agent fires on the base cadence (e.g. weekly on the chosen day and time) with `--scheduled`, and the engine skips runs until `BACKUP_INTERVAL_DAYS` have passed since the last backup:
 
-- The launchd agent invokes the CLI with `--scheduled`, which enables this gating.
-- The last backup date is read from the dated folders already in your backup directory — no extra state file.
-- Manual runs (`get-reflect backup`) omit `--scheduled` and **always** back up.
+- The last backup date is read from the dated folders in your backup directory. There is no separate state file.
+- Manual runs (`vaulby backup`, or **Back up now** in the app) always back up.
+- `0` or unset means "run on every cadence".
 
-The wizard sets `BACKUP_INTERVAL_DAYS` for you (e.g. `14` for every 2 weeks, `56` for every 2 months). `0` or unset means "run on every cadence".
+Each run also writes `~/.config/vaulby/last-run.json` (outcome, vault counts, error), which the app reads for its status and notifications. It plays no part in the interval decision.
+
+## Manual setup
+
+Configuration lives in `~/.config/vaulby/config.env`:
+
+```
+OP_SERVICE_ACCOUNT_TOKEN=ops_...your_token...
+BACKUP_PATH=/Volumes/Backup/1password      # optional, default: iCloud Drive
+BACKUP_INTERVAL_DAYS=14                    # optional
+BACKUP_RETENTION=3m                        # optional, off by default
+```
+
+`BACKUP_RETENTION` removes old backups after each successful backup: a number followed by `d` (days, up to 365), `w` (weeks, up to 104) or `m` (months, up to 60). Dated folders older than that are deleted permanently, but the newest backup is always kept. Leave it out to keep every backup.
+
+Keep it owner-only (`chmod 700 ~/.config/vaulby && chmod 600 ~/.config/vaulby/config.env`). Then run `vaulby setup` for the scheduler, or manage launchd by hand:
+
+```bash
+launchctl list | grep vaulby          # is it loaded?
+launchctl start com.user.vaulby       # run a scheduled backup now
+tail -f ~/Library/Logs/vaulby.log     # watch the log
+```
 
 ## Output structure
 
 ```
-…/get-reflect-backups/
-└── 2026-06-12/
+…/backups/
+└── 2026-12-21/
     ├── my-vault/
-    │   ├── backup.json    # Full item data (all fields)
-    │   └── backup.csv     # Flattened fields (tab-separated)
+    │   ├── backup.json    # full item data
+    │   └── backup.csv     # flattened fields, tab-separated
     └── work-vault/
         ├── backup.json
         └── backup.csv
 ```
 
-If run multiple times on the same day, subsequent runs append a timestamp suffix (e.g. `my-vault-143052`). Files are written `0600` inside `0700` folders.
+A second run on the same day adds a time suffix (e.g. `my-vault-143052`).
 
 ## CSV columns
 
-| Column   | Source                              |
-| -------- | ----------------------------------- |
-| Title    | Item title                          |
-| Url      | Primary URL from item               |
-| Username | Field with purpose USERNAME         |
-| Password | Field with purpose PASSWORD         |
-| OTPAuth  | OTP field value (TOTP seed URI)     |
-| Favorite | Whether item is favorited           |
-| Archived | Whether item is archived            |
-| Tags     | Semicolon-separated tags            |
-| Notes    | Field with purpose NOTES            |
+| Column   | Source                          |
+| -------- | ------------------------------- |
+| Title    | Item title                      |
+| Url      | Primary URL of the item         |
+| Username | Field with purpose USERNAME     |
+| Password | Field with purpose PASSWORD     |
+| OTPAuth  | OTP field value (TOTP seed URI) |
+| Favorite | Whether the item is a favorite  |
+| Archived | Whether the item is archived    |
+| Tags     | Semicolon-separated tags        |
+| Notes    | Field with purpose NOTES        |
 
 ## How it works
 
-The 1Password CLI has no `export` command, so GetReflect:
+The 1Password CLI has no `export` command, so Vaulby:
 
-1. Lists all vaults via `op vault list --format json`
-2. For each vault, lists items via `op item list --vault <id> --format json`
-3. Fetches full details for each item concurrently (global limit of 3) via `op item get`
-4. Writes `backup.json` (array of all items) and `backup.csv` (flattened fields)
+1. lists vaults with `op vault list --format json`,
+2. lists each vault's items with `op item list --vault <id> --format json`,
+3. fetches every item with `op item get`, at most 3 at a time across all vaults,
+4. writes `backup.json` and `backup.csv` per vault.
 
-All CLI calls use `--cache` to reduce redundant server requests, and every subprocess runs through `execFile` with argument arrays — never a shell.
+Every `op` call uses `--cache` and runs as a direct subprocess with an argument list, never through a shell. The token is passed in the environment, never on the command line.
 
 ## Development
 
-```bash
-git clone git@github.com:dm3yb/get-reflect.git && cd get-reflect && pnpm install
+The engine is Go (`cmd/`, `internal/`); the app is SwiftUI (`macos/`), and bundles the engine.
 
-pnpm run setup         # run any command from sources via tsx (also: backup/status/uninstall)
-pnpm run test          # Vitest
-pnpm run typecheck     # tsc --noEmit
-pnpm run lint          # Oxlint
-pnpm run format        # Oxfmt (also sorts imports)
-pnpm run build         # compile to dist/ (what npm publishes)
+```bash
+go test ./...                       # engine tests
+golangci-lint run                   # lint
+go run ./cmd/vaulby status     # run any command from source
+
+brew install xcodegen
+xcodegen generate --spec macos/project.yml
+xcodebuild test -project macos/Vaulby.xcodeproj -scheme Vaulby -destination 'platform=macOS,arch=arm64'
 ```
 
-A Husky pre-push hook runs `format:check`, `lint`, and `test`. CI runs the same checks plus `typecheck` on every push and PR.
+`lefthook install` sets up the pre-push hook (golangci-lint, which also checks formatting, and `go test -race`). Releases, signing and notarization are described in [docs/macos-distribution.md](docs/macos-distribution.md).
 
 ## License
 
 [MIT](LICENSE) © Dmytro Bobryshev
+
+Vaulby is an independent project. It is not made by or affiliated with 1Password. 1Password is a trademark of AgileBits Inc.
