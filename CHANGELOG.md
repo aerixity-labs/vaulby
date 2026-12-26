@@ -1,5 +1,29 @@
 # Changelog
 
+## [2.0.0](https://github.com/aerixity-labs/vaulby/compare/v1.2.0...v2.0.0) (2026-12-26)
+
+
+### ⚠ BREAKING CHANGES
+
+* rewrite the engine in Go
+* the get-reflect npm package is replaced by the vaulby CLI and the Vaulby app. Existing setups are migrated on first run.
+
+### Features
+
+* add the Vaulby macOS menu bar app ([440fc5b](https://github.com/aerixity-labs/vaulby/commit/440fc5b6592c283487ae521cc456014daa0f63d6))
+* **app:** sweep a sheen over the backup progress strip ([d599c15](https://github.com/aerixity-labs/vaulby/commit/d599c152fab87070efeb698b0d5d1ee109f8767b))
+* rewrite the engine in Go ([c969fa2](https://github.com/aerixity-labs/vaulby/commit/c969fa2af21ee5d35c01680d8b293d647ba97709))
+
+
+### Bug Fixes
+
+* **app:** show backup progress while the backup runs ([fe22c45](https://github.com/aerixity-labs/vaulby/commit/fe22c45eaf1d2f40bb6249cea4f583585c2fb885))
+
+
+### Miscellaneous Chores
+
+* remove the TypeScript CLI ([38b654e](https://github.com/aerixity-labs/vaulby/commit/38b654e1b181b9a509b6fb3d0334a85f0f69854c))
+
 ## [1.2.0](https://github.com/aerixity-labs/vaulby/compare/v1.1.0...v1.2.0) (2026-06-14)
 
 
